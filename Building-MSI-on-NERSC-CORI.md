@@ -1,8 +1,8 @@
 Instructions to build MSI on the CORI machine at NERSC:
 
 ## Install SCOREC/core ##
-Currently the develop and master branches of MSI depend on the `install_apfField` branch of `SCOREC/core`. 
-Work is in-progress to make MSI instead depend on the develop/master branches of `SCOREC/core`, but in the meantime follow [these](https://github.com/SCOREC/core/wiki/Building-on-NERSC-Cori) instructions to build core, but be sure to ```git checkout install_apfField``` prior to configuring/compiling/installing core.
+
+Follow this instruction: [Building on NERSC Cori](https://github.com/SCOREC/core/wiki/Building-on-NERSC-Cori) to configure/compile/install `PUMI/core`.
 
 ## Load PETSc Module ##
 
